@@ -1,0 +1,21 @@
+@media(max-width:767px){
+ header{height:56px}
+ #home{font-size:16px}
+ #collection,nav button{font-size:13px;padding:9px}
+ .hero{padding:12px 0}
+ .hero small,.info small,.action{display:none}
+ .hero h1{margin:0;font-size:clamp(26px,8vw,38px)}
+ .hero p{font-size:12px;margin:5px 0}
+ .grid{gap:10px;padding:0 0 10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .card{height:clamp(140px,calc(50svh - 88px),380px)}
+ .info{padding:10px 4px;text-align:center;align-items:center;background:linear-gradient(transparent 38%,#040812f7)}
+ strong{font-size:clamp(17px,5vw,25px);margin:0;text-wrap:balance}
+ dialog{margin:auto auto 0;width:100%;max-width:100%;border-radius:20px 20px 0 0}
+ nav{padding:6px}
+ nav small{font-size:10px;letter-spacing:.08em}
+ article{padding:12px;font-size:15px}
+ article p br{display:none}
+ article p{text-align:left}
+ footer button{width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

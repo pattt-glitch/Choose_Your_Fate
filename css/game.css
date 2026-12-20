@@ -1,0 +1,20 @@
+.playing header{display:none}
+.playing{background:black}
+.stage{max-width:960px;margin:auto;padding-bottom:12px}
+nav{padding:6px 12px}
+nav button{padding:6px 12px}
+.stage figure{margin:0 auto;overflow:hidden;width:min(100%,768px,clamp(420px,calc(150svh - 615px),768px));aspect-ratio:3/2}
+.stage img{display:block;width:200%}
+article{width:min(760px,96%);margin:10px auto 0;background:#10131d;border:1px solid #ffffff30;padding:12px 20px;border-radius:16px;animation:appear .25s}
+article h2{margin:0;font-size:26px}
+article p{margin:6px 0;line-height:1.35}
+article strong{font:600 16px system-ui;color:var(--accent);margin:0}
+.choice{display:block;width:100%;text-align:left;margin-top:7px;background:#ffffff09;min-height:48px}
+.choice b,.details b{color:var(--accent);margin-right:12px}
+.result,.library{width:min(780px,92%);margin:28px auto;animation:appear .45s}
+.result .art,dialog .art{border-radius:14px;margin:18px auto}
+.details{animation:appear .55s .4s both}
+progress{width:min(340px,90%);accent-color:var(--gold)}
+footer{justify-content:center;gap:10px;flex-wrap:wrap;padding:22px 0}
+.library h2{margin-top:32px}
+.library button{margin:4px}
